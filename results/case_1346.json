@@ -1,0 +1,20 @@
+{
+  "farm": "large_irregular",
+  "beta1": 0.1,
+  "beta2": 0.2,
+  "penalty": "linear",
+  "seed": 2,
+  "size_class": "large",
+  "shape": "irregular",
+  "n_wt": 49,
+  "maxiter": 2000,
+  "wall_time_s": 392.0078070163727,
+  "final_constraint_violation": 0.0,
+  "iter_to_feasible": 142,
+  "is_feasible": true,
+  "aep_initial": 261408365.97689617,
+  "aep_final": 294250003.8652537,
+  "aep_improvement_pct": 12.563346152150363,
+  "n_iterations": 1349,
+  "case_id": 1346
+}

@@ -1,0 +1,14 @@
+# pixi environments
+.pixi/*
+!.pixi/config.toml
+
+# Python
+__pycache__/
+*.pyc
+
+# Large/external directories
+TopFarm2/
+Portfolio/
+
+# SLURM logs
+slurm-*.out

@@ -1,0 +1,20 @@
+{
+  "farm": "large_square",
+  "beta1": 0.5,
+  "beta2": 0.1,
+  "penalty": "quadratic",
+  "seed": 0,
+  "size_class": "large",
+  "shape": "square",
+  "n_wt": 49,
+  "maxiter": 2000,
+  "wall_time_s": 378.6458282470703,
+  "final_constraint_violation": 35262750.187793985,
+  "iter_to_feasible": -1,
+  "is_feasible": false,
+  "aep_initial": 252836121.10701331,
+  "aep_final": 280310314.94684726,
+  "aep_improvement_pct": 10.866403787378722,
+  "n_iterations": 2000,
+  "case_id": 1197
+}
